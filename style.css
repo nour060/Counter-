@@ -1,0 +1,21 @@
+#countlbl{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: Helvetica;
+}
+#btncontainer{
+    text-align: center;
+}
+.btns{
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color:hsla(328, 100%, 70%);
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.25;
+}
+.btns:hover{
+    background-color:#f52c97;
+}
